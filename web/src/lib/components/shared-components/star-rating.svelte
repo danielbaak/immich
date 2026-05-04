@@ -63,6 +63,13 @@
   use:shortcuts={[
     { shortcut: { key: 'ArrowLeft' }, preventDefault: false, onShortcut: (event) => event.stopPropagation() },
     { shortcut: { key: 'ArrowRight' }, preventDefault: false, onShortcut: (event) => event.stopPropagation() },
+    // Star rating shortcuts
+    { shortcut: { key: '1' }, preventDefault: false, onShortcut: (event) => { handleSelect(1); event.stopPropagation(); } },
+    { shortcut: { key: '2' }, preventDefault: false, onShortcut: (event) => { handleSelect(2); event.stopPropagation(); } },
+    { shortcut: { key: '3' }, preventDefault: false, onShortcut: (event) => { handleSelect(3); event.stopPropagation(); } },
+    { shortcut: { key: '4' }, preventDefault: false, onShortcut: (event) => { handleSelect(4); event.stopPropagation(); } },
+    { shortcut: { key: '5' }, preventDefault: false, onShortcut: (event) => { handleSelect(5); event.stopPropagation(); } },
+    { shortcut: { key: '0' }, preventDefault: false, onShortcut: (event) => { handleSelect(0); event.stopPropagation(); } },
   ]}
 >
   <legend class="sr-only">{$t('rating')}</legend>
